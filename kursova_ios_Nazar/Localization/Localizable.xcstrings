@@ -1,0 +1,570 @@
+{
+  "sourceLanguage": "uk",
+  "strings": {
+    "": {},
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "TheCocktailDB": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "TheCocktailDB"
+          }
+        }
+      }
+    },
+    "Алкогольні": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Alcoholic"
+          }
+        }
+      }
+    },
+    "Безалкогольні": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nonalcoholic"
+          }
+        }
+      }
+    },
+    "Введіть інгредієнт, наприклад м’ята": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Enter an ingredient, such as mint"
+          }
+        }
+      }
+    },
+    "Введіть назву, наприклад Мохіто": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Enter a name, such as Mojito"
+          }
+        }
+      }
+    },
+    "Видалити з улюблених": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Remove from Favorites"
+          }
+        }
+      }
+    },
+    "Випадковий коктейль": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Random Cocktail"
+          }
+        }
+      }
+    },
+    "Відкрийте новий рецепт": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Discover a new recipe"
+          }
+        }
+      }
+    },
+    "Відкрити інструкцію в Google Перекладачі": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Open Instructions in Google Translate"
+          }
+        }
+      }
+    },
+    "Головна": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "Добірка": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Collection"
+          }
+        }
+      }
+    },
+    "Добірка недоступна": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Collection Unavailable"
+          }
+        }
+      }
+    },
+    "Добірки": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Collections"
+          }
+        }
+      }
+    },
+    "Додати до улюблених": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Add to Favorites"
+          }
+        }
+      }
+    },
+    "Дозвольте додавання фото в налаштуваннях.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Allow the app to add photos in Settings."
+          }
+        }
+      }
+    },
+    "З лаймом": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "With Lime"
+          }
+        }
+      }
+    },
+    "З м’ятою": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "With Mint"
+          }
+        }
+      }
+    },
+    "За інгредієнтом": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "By Ingredient"
+          }
+        }
+      }
+    },
+    "За назвою": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "By Name"
+          }
+        }
+      }
+    },
+    "Зберегти фото": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Save Photo"
+          }
+        }
+      }
+    },
+    "Інгредієнти": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ingredients"
+          }
+        }
+      }
+    },
+    "Інструкція відсутня": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "No instructions available"
+          }
+        }
+      }
+    },
+    "Історія": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Історія порожня": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "No History Yet"
+          }
+        }
+      }
+    },
+    "Класичні напої": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Classic Drinks"
+          }
+        }
+      }
+    },
+    "Коктейлі": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cocktails"
+          }
+        }
+      }
+    },
+    "Мова": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "Мої улюблені коктейлі": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "My Favorite Cocktails"
+          }
+        }
+      }
+    },
+    "Натисніть серце в рецепті, щоб зберегти його.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "device": {
+              "applevision": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Tap the heart in a recipe to save it."
+                }
+              },
+              "ipad": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Tap the heart in a recipe to save it."
+                }
+              },
+              "iphone": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Tap the heart in a recipe to save it."
+                }
+              },
+              "mac": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Click the heart in a recipe to save it."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "machine_translated",
+                  "value": "Select the heart in a recipe to save it."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Не вдалося виконати пошук. Перевірте з’єднання.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Search failed. Check your connection."
+          }
+        }
+      }
+    },
+    "Не вдалося завантажити рецепт. Повторити": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Couldn’t load the recipe. Try Again"
+          }
+        }
+      }
+    },
+    "Не вдалося зберегти зміни.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Couldn’t save changes."
+          }
+        }
+      }
+    },
+    "Не вдалося зберегти фото.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Couldn’t save the photo."
+          }
+        }
+      }
+    },
+    "Не вдалося отримати рецепт": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Couldn’t Get the Recipe"
+          }
+        }
+      }
+    },
+    "Немає рецептів": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "No Recipes"
+          }
+        }
+      }
+    },
+    "Нічого не знайдено. Спробуйте іншу назву або англійський варіант.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "No results found. Try a different name or the English name."
+          }
+        }
+      }
+    },
+    "Обираємо коктейль…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Choosing a cocktail…"
+          }
+        }
+      }
+    },
+    "Обрати інший коктейль": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Choose Another Cocktail"
+          }
+        }
+      }
+    },
+    "Очистити": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "Очистити історію?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Clear History?"
+          }
+        }
+      }
+    },
+    "Перекласти українською": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Translate to Ukrainian"
+          }
+        }
+      }
+    },
+    "Повторити": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "Поділитися рецептом": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Share Recipe"
+          }
+        }
+      }
+    },
+    "Показати оригінал": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Show Original"
+          }
+        }
+      }
+    },
+    "Пошук": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Search"
+          }
+        }
+      }
+    },
+    "Приготування": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Directions"
+          }
+        }
+      }
+    },
+    "Скасувати": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Тут з’являться останні 20 переглянутих рецептів.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Your 20 most recently viewed recipes will appear here."
+          }
+        }
+      }
+    },
+    "Українською або англійською": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "In Ukrainian or English"
+          }
+        }
+      }
+    },
+    "Улюблених ще немає": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "No Favorites Yet"
+          }
+        }
+      }
+    },
+    "Улюблені": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Favorites"
+          }
+        }
+      }
+    },
+    "Фото збережено.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Photo saved."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
